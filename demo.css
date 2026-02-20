@@ -1,0 +1,34 @@
+.heading{
+	color: blue;
+	font-weight: bold;
+	font-style: italic;
+}
+.header-part{
+	padding: 15px;
+}
+.heading1{
+	color: white;
+	font-weight: bold;
+}
+.background-color{
+	background-color: blue;
+}
+.paragraph{
+	color: white;
+}
+.b{
+	border-radius: 30px;
+}
+.background-box{
+background-color: grey;
+border-radius: 5px;
+}
+
+
+
+
+.about{
+	color: white;
+	font-size: 30px;
+	text-align: center;
+}
